@@ -119,7 +119,7 @@ Caveats on these measurements: one run per configuration (no repetitions, no err
 ## Quick start
 
 ```bash
-git clone https://github.com/Gotrone/cfd-benchmark-suite.git
+git clone https://github.com/pierrick-vignal/cfd-benchmark-suite.git
 cd cfd-benchmark-suite
 python -m venv .venv
 .venv\Scripts\activate          # Linux / macOS: source .venv/bin/activate

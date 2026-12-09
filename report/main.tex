@@ -49,7 +49,7 @@ The thesis proposal asks for a benchmarking suite with four components:
   \item post-processing pipelines for consistent evaluation and comparison;
   \item an online application with dataset access, documentation and a leaderboard.
 \end{enumerate}
-This report describes the implementation of these components in the open-source package \texttt{cfdbench}\footnote{\url{https://github.com/Gotrone/TFM}} and the experiments carried out with it.
+This report describes the implementation of these components in the open-source package \texttt{cfdbench}\footnote{\url{https://github.com/pierrick-vignal/cfd-benchmark-suite}} and the experiments carried out with it.
 
 \subsection{Scope and honesty about what was done}
 \textbf{The reference data are simulated by a solver written for this work, not experimental measurements.} The proposal mentions experimentally validated datasets; these were not integrated. The suite is therefore a working, tested pipeline with a self-generated 2D laminar benchmark, designed so that real datasets can be plugged in later. Section~\ref{sec:limits} lists the limitations in detail.
@@ -311,7 +311,7 @@ Future work, in order of expected value:
 \appendix
 \section{Reproducing the results}
 \begin{lstlisting}
-git clone https://github.com/Gotrone/TFM.git && cd TFM
+git clone https://github.com/pierrick-vignal/cfd-benchmark-suite.git && cd cfd-benchmark-suite
 python -m venv .venv && .venv\Scripts\activate
 pip install -e ".[dev]"
 pytest                      # 24 tests

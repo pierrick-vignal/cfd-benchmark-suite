@@ -1,6 +1,6 @@
 # CFD Flow Prediction Benchmarking Suite
 
-Master's thesis project (Master in High Performance Computing, Universidade da Coruña, 2024-2025; supervisors: Emilio J. Padrón González and Omar A. Mures).
+Work in progress, built on the topic of my master's thesis (exchange year in High Performance Computing, Universidade da Coruña, 2024-2025; topic supervised by Emilio J. Padrón González and Omar A. Mures).
 
 **Problem.** In CFD flow prediction, models are rarely tested on common datasets and code is often not shared, so results are hard to reproduce and compare. This repository is a small, reproducible benchmarking suite that covers the full loop:
 
